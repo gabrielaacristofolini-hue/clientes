@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "02/12/2026 às 15:38",
+  "atualizadoEm": "02/12/2026 às 15:43",
   "grupos": [
   { "id": "rec", "titulo": "Clientes recorrentes", "clientes": [
     { "nome": "VILA 86", "segmento": "Moda streetwear", "plataformas": ["meta", "google"], "mensal": 200, "inicio": "", "revisao": "02/12/2026", "situacao": "Ativo",
@@ -8,8 +8,8 @@
       "reporte": "Pausamos o trabalho nesta conta por enquanto, até definirmos se vamos retomar. Até aqui, as campanhas traziam bastante agendamento de revisão, mas poucos contatos de remap, e o próximo passo previsto era refazer a campanha de remap, buscando contatos mais qualificados, mesmo que o custo por lead ficasse mais alto." }
   ] },
   { "id": "recpsi", "titulo": "Psicólogos recorrentes", "clientes": [
-    { "nome": "NARA", "segmento": "Psicologia", "plataformas": ["google"], "conta": "775-492-4225", "mensal": 200, "inicio": "30/09/2026", "revisao": "27/11/2026", "situacao": "Campanhas pausadas · promoção atingida",
-      "reporte": "Campanhas pausadas até a entrada dos créditos do Google, como a cliente prefere. Os contatos chegaram, mas não viraram resultado: os termos de pesquisa estavam fracos e, até agora, acreditamos que não houve fechamentos; no período todo, praticamente sem resultado. A campanha rodava para atendimento online, em mais regiões e só em dias de semana. Durante a pausa, vamos reformular o site e reajustar as campanhas para o retorno, e queremos alinhar com você a dinâmica de Instagram/Meta que você comentou." },
+    { "nome": "NARA", "segmento": "Psicologia", "plataformas": ["google"], "conta": "775-492-4225", "mensal": 200, "inicio": "30/09/2026", "revisao": "02/12/2026", "situacao": "Campanhas pausadas · promoção atingida",
+      "reporte": "Campanhas pausadas até a entrada dos créditos do Google, como a cliente prefere; assim que caírem, reativamos com uma estratégia ajustada a partir dos últimos feedbacks. Os contatos chegaram, mas não viraram resultado: os termos de pesquisa estavam fracos e, até agora, acreditamos que não houve fechamentos; no período todo, praticamente sem resultado. A campanha rodava para atendimento online, em mais regiões e só em dias de semana. Durante a pausa, vamos reformular o site e reajustar as campanhas para o retorno, e queremos alinhar com você a dinâmica de Instagram/Meta que você comentou." },
     { "nome": "NATHALIA", "segmento": "Psicologia", "plataformas": ["google"], "mensal": 200, "inicio": "23/09/2026", "revisao": "27/11/2026", "situacao": "Ativo",
       "reporte": "Segue dentro do padrão, com custo por conversão um pouco mais alto porque a campanha é local, só na região de São Carlos, com foco em contatos de perfil mais high ticket. Já houve retornos positivos e fechamentos. Estamos levantando com a cliente como foi esta última semana, para fazer alterações na semana que vem. Na última otimização, incluímos novas palavras-chave para aumentar o volume de conversões e concentramos o investimento numa só campanha, a que mais converte. A verificação da conta precisa ser feita até 02/12." },
     { "nome": "CLÉCIA", "segmento": "Psicologia", "plataformas": ["google"], "conta": "128-846-8174", "mensal": 200, "inicio": "22/09/2026", "revisao": "02/12/2026", "situacao": "Campanhas pausadas · promoção atingida",
