@@ -1,11 +1,11 @@
 {
-  "atualizadoEm": "01/12/2026 às 15:25",
+  "atualizadoEm": "02/12/2026 às 15:19",
   "diaPagamento": 10,
   "regra30": false,
   "grupos": [
   { "id": "rec", "titulo": "Clientes recorrentes", "clientes": [
-    { "nome": "LEO CAR", "segmento": "Concessionária", "plataformas": ["meta"], "mensal": 250, "inicio": "", "revisao": "01/12/2026", "situacao": "Ativo",
-      "reporte": "Campanhas rodando dentro do padrão, com custo por lead estável. Dos 11 carros da lista atual, 8 estão no ar (ASX, Toro, EcoSport, Cronos, City, March, Onix LTZ e Fusca), cada um com sua campanha de mensagem. Spin, Prisma e HB20 vão entrar com criativos novos: estamos aguardando a produção e a edição dos vídeos e, se demorar, subimos com peças estáticas para não deixar esses carros parados. Hoje (01/12) enviamos o relatório ao cliente, pedimos um retorno sobre a qualidade dos leads e encaminhamos o código para a recarga de saldo da conta. Assim que ele responder, vamos alinhar se algum dos carros ativos precisa ser trocado." },
+    { "nome": "LEO CAR", "segmento": "Concessionária", "plataformas": ["meta"], "mensal": 250, "inicio": "", "revisao": "02/12/2026", "situacao": "Ativo",
+      "reporte": "Campanhas rodando dentro do padrão, com custo por lead estável. Os vídeos que solicitamos para os anúncios ainda não foram produzidos pelo cliente, então hoje quase todos os carros estão rodando com criativos estáticos. Enviamos o relatório e pedimos um retorno sobre a qualidade dos leads, que o cliente ficou de passar, e encaminhamos o código para a recarga de saldo da conta, que estamos aguardando. Vamos propor uma reunião de feedback para definir quais carros saem e quais entram na lista e já começar os novos com vídeos." },
     { "nome": "BAHIA AUTOMARCAS", "segmento": "Concessionária", "plataformas": ["meta"], "mensal": 250, "inicio": "16/11/2026", "revisao": "01/12/2026", "situacao": "Ativo",
       "reporte": "A campanha de contratação de vendedor rodou e foi pausada. A campanha de reconhecimento segue rodando e hoje (01/12) recebeu um anúncio novo de Black Friday. Nas campanhas de mensagem, trocamos a mensagem inicial do WhatsApp para “Olá! Quero agendar uma visita e conhecer as condições para o [modelo]”, para filtrar os contatos. O volume caiu e o custo por lead ficou um pouco maior, mas o cliente relatou que a qualificação dos contatos e o número de visitas melhoraram, então vamos manter essa configuração e seguir acompanhando a relação contatos × visitas." }
   ] }
