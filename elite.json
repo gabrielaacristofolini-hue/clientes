@@ -5,9 +5,9 @@
   "grupos": [
   { "id": "rec", "titulo": "Clientes recorrentes", "clientes": [
     { "nome": "LEO CAR", "segmento": "Concessionária", "plataformas": ["meta"], "mensal": 250, "inicio": "", "revisao": "09/12/2026", "situacao": "Ativo",
-      "reporte": "Atualizamos os carros que estão rodando, com a entrada de carros novos e investimento de até R$ 200 por dia. Parte dos carros roda com vídeo e estático, e parte só com estático. Seguimos acompanhando e coletando o feedback do cliente, e toda sexta-feira enviamos um relatório da conta." },
+      "reporte": "Atualizamos os carros que estão rodando, com a entrada de carros novos e investimento de até R$ 200 por dia. Parte dos carros roda com vídeo e estático, e parte só com estático. Também vamos subir um criativo novo do Fiesta. Seguimos acompanhando e coletando o feedback do cliente, e toda sexta-feira enviamos um relatório da conta." },
     { "nome": "BAHIA AUTOMARCAS", "segmento": "Concessionária", "plataformas": ["meta"], "mensal": 250, "inicio": "16/11/2026", "revisao": "09/12/2026", "situacao": "Ativo",
-      "reporte": "Conectamos o número dos vendedores às campanhas e vamos alterar os carros que estão rodando: parte dos carros vai direcionar os contatos para um vendedor e parte para outro. Só estamos aguardando os criativos ficarem prontos para subir. Também vamos subir um criativo novo do Fiesta. Toda sexta-feira enviamos um relatório da conta." }
+      "reporte": "Conectamos o número dos vendedores às campanhas e vamos alterar os carros que estão rodando: parte dos carros vai direcionar os contatos para um vendedor e parte para outro. Só estamos aguardando os criativos ficarem prontos para subir. Toda sexta-feira enviamos um relatório da conta." }
   ] }
   ]
 }
