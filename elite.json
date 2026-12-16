@@ -1,13 +1,13 @@
 {
-  "atualizadoEm": "09/12/2026 às 16:02",
+  "atualizadoEm": "16/12/2026 às 10:19",
   "diaPagamento": 10,
   "regra30": false,
   "grupos": [
   { "id": "rec", "titulo": "Clientes recorrentes", "clientes": [
-    { "nome": "LEO CAR", "segmento": "Concessionária", "plataformas": ["meta"], "mensal": 250, "inicio": "", "revisao": "09/12/2026", "situacao": "Ativo",
-      "reporte": "Atualizamos os carros que estão rodando, com a entrada de carros novos e investimento de até R$ 200 por dia. Parte dos carros roda com vídeo e estático, e parte só com estático. Também vamos subir um criativo novo do Fiesta. Seguimos acompanhando e coletando o feedback do cliente, e toda sexta-feira enviamos um relatório da conta." },
-    { "nome": "BAHIA AUTOMARCAS", "segmento": "Concessionária", "plataformas": ["meta"], "mensal": 250, "inicio": "16/11/2026", "revisao": "09/12/2026", "situacao": "Ativo",
-      "reporte": "Conectamos o número dos vendedores às campanhas e vamos alterar os carros que estão rodando: parte dos carros vai direcionar os contatos para um vendedor e parte para outro. Só estamos aguardando os criativos ficarem prontos para subir. Toda sexta-feira enviamos um relatório da conta." }
+    { "nome": "LEO CAR", "segmento": "Concessionária", "plataformas": ["meta"], "mensal": 250, "inicio": "", "revisao": "16/12/2026", "situacao": "Ativo",
+      "reporte": "As campanhas seguem num padrão de custo por conversão, e os leads estão chegando. O ponto de atenção é a recarga: ela precisa ser feita hoje (16/12), sem falta, para o saldo não acabar, e já perguntamos ao cliente se podemos fazer. Ainda aguardamos o retorno dele sobre o último feedback que pedimos. Toda sexta-feira enviamos um relatório da conta." },
+    { "nome": "BAHIA AUTOMARCAS", "segmento": "Concessionária", "plataformas": ["meta"], "mensal": 250, "inicio": "16/11/2026", "revisao": "16/12/2026", "situacao": "Ativo",
+      "reporte": "Tivemos os primeiros contatos com os números dos vendedores, e estamos acompanhando para entender como foram e o que podemos mudar ou melhorar. O custo por conversão caiu, o que é positivo. Agora aguardamos o feedback do cliente sobre esses contatos. Toda sexta-feira enviamos um relatório da conta." }
   ] }
   ]
 }
