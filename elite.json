@@ -1,13 +1,13 @@
 {
-  "atualizadoEm": "21/12/2026 às 06:26",
+  "atualizadoEm": "21/12/2026 às 07:01",
   "diaPagamento": 10,
   "regra30": false,
   "grupos": [
   { "id": "rec", "titulo": "Clientes recorrentes", "clientes": [
-    { "nome": "LEO CAR", "segmento": "Concessionária", "plataformas": ["meta"], "mensal": 250, "inicio": "", "revisao": "16/12/2026", "situacao": "Ativo",
-      "reporte": "As campanhas seguem num padrão de custo por conversão, e os leads estão chegando. A recarga já foi feita. Ainda aguardamos o retorno do cliente sobre o último feedback que pedimos. Toda sexta-feira enviamos um relatório da conta." },
-    { "nome": "BAHIA AUTOMARCAS", "segmento": "Concessionária", "plataformas": ["meta"], "mensal": 250, "inicio": "16/11/2026", "revisao": "17/12/2026", "situacao": "Ativo",
-      "reporte": "Tivemos os primeiros contatos com os números dos vendedores, e estamos acompanhando para entender como foram e o que podemos mudar ou melhorar. O custo por conversão caiu, o que é positivo. Agora aguardamos o feedback do cliente sobre esses contatos. Também vamos colocar o valor dos carros nas legendas dos vídeos, depois de confirmar os valores com os vendedores. Toda sexta-feira enviamos um relatório da conta." }
+    { "nome": "LEO CAR", "segmento": "Concessionária", "plataformas": ["meta"], "mensal": 250, "inicio": "", "revisao": "21/12/2026", "situacao": "Ativo",
+      "reporte": "Subimos os carros novos hoje. No total, são 11 carros rodando, com R$ 14 de orçamento por dia cada um, e estamos acompanhando como vai ficar o gasto. Toda sexta-feira enviamos um relatório da conta." },
+    { "nome": "BAHIA AUTOMARCAS", "segmento": "Concessionária", "plataformas": ["meta"], "mensal": 250, "inicio": "16/11/2026", "revisao": "21/12/2026", "situacao": "Ativo",
+      "reporte": "Subimos os carros novos hoje: são 3 carros direcionados para cada um dos 2 vendedores. O próximo passo é colher o feedback dos contatos nos próximos dias. Toda sexta-feira enviamos um relatório da conta." }
   ] }
   ]
 }
